@@ -1,9 +1,8 @@
-#** Sources of information**-->
+# **Sources for inspiration:**
 1.https://www.youtube.com/watch?v=wdEAco2JqkQ A Shimon is a four-armed robot marimba player built at the Georgia Institute of Technology. He uses machine-learning programs, trained on music theory and a wide range of musical styles, to improvise melodies, sometimes playing chord structures that would be physically impossible for humans to hit.
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.aspenpublicradio.org%2Fpost%2Frobot-musicians-are-taking-over-ideas-fest&psig=AOvVaw2pHKRkGFiunSTeDIqDRaRs&ust=1601192656679000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPiTm4TghewCFQAAAAAdAAAAABAU)
-More reference for Shimon Robot: https://qz.com/689827/moogfest-shimon-music-robot/
+![](https://www.aspenpublicradio.org/sites/kajx/files/201706/screen_shot_2017-06-29_at_4.27.56_pm.png)
 
-2.https://www.youtube.com/watch?v=5M5ao1D4jWo In this project the sound ( music ) produced is pure mechanical & electrical sound. Ofcourse, All instruments(except for the Tesla coil) are automatically controlled by computer's MIDI signal.
+2.https://www.youtube.com/watch?v=5M5ao1D4jWo In this project the sound ( music ) produced is pure mechanical & electrical sound. Of course, All instruments(except for the Tesla coil) are automatically controlled by computer's MIDI signal.
 
 ATmega's micro controller and few logic chips helps decoding the MIDI signals and drive the transistor. Audio modulated tesla coil operated by passing computer's analog audio signals to interrupter.
 
@@ -11,9 +10,9 @@ Devices used Desktop computer HDD Speaker - Intro(Chorus)#1, Verse#3, Hook#2 42A
 
 Program used MIDI Editing & Output - FL studio Programming - Visual studio 2015, Visual micro, Arduino IDE
 
-3.https://www.youtube.com/watch?v=39YUvCqxPSs This is a project where a robot musician has been drawn out from floppy disks , several placed in a line and controlled using arduino. With the help of several alternating frequencies and thus producing alternate moments with different delays , we hear a catchy music tune.
+3.https://www.youtube.com/watch?v=39YUvCqxPSs This is a project where a robot musician has been drawn out from floppy disks , several placed in a line and controlled using Arduino. With the help of several alternating frequencies and thus producing alternate moments with different delays , we hear a catchy music tune.
 
-4.https://www.youtube.com/watch?v=iL4rsxR5GnI This is a "performance" of Leroy Anderson's 1950 symphonic arrangement, with the typewriter percussion instrument played by a combination 1960s Smith Corona electric typewriter, custom PCB, Arduino, and a Macintosh computer.Idea, hardware and software design by Chris Gregg, Tufts University Computer Science Department. Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, Somerville, MA.
+4.https://www.youtube.com/watch?v=iL4rsxR5GnI This is a "performance" of Leroy Anderson's 1950 symphonic arrangement, with the typewriter percussion instrument played by a combination 1960s Smith Corona electric typewriter, custom PCB, Arduino, and a Macintosh computer. Idea, hardware and software design by Chris Gregg, Tufts University Computer Science Department. Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, Somerville, MA.
 
 5.https://www.youtube.com/watch?v=M18kSpiUdMM About this project : Arduino powered Polytonal Musical Tesla Coil(Paul and Eakin explain the work behind one of their recent projects, a mini, musical tesla coil that sings up to 10 voices at once)
 
@@ -21,4 +20,4 @@ Program used MIDI Editing & Output - FL studio Programming - Visual studio 2015,
 
 Xylophone using Arduino and Servos
 
-7.https://www.youtube.com/watch?v=DtzvykU1vIg About this project : The device is a robot that can play a fully automated acustic guitar. The commands are transmitted by an android smartphone, that by the means of a terminal Bluetooth send the code to Arduino, this code corresponds to the song to perform. Arduino decodes the received code and processes the program corresponding to one of the tasks stored in memory, providing the actuators (motor steppers and servomotors) the necessary instructions for the correct function of the robot. The guitar is placed horizontally on a smooth and regular surface where all the handcrafted supports are to support the various actuators.
+7.https://www.youtube.com/watch?v=DtzvykU1vIg About this project : The device is a robot that can play a fully automated acoustic guitar. The commands are transmitted by an android smartphone, that by the means of a terminal Bluetooth send the code to Arduino, this code corresponds to the song to perform. Arduino decodes the received code and processes the program corresponding to one of the tasks stored in memory, providing the actuators (motor steppers and servomotors) the necessary instructions for the correct function of the robot. The guitar is placed horizontally on a smooth and regular surface where all the handcrafted supports are to support the various actuators.
