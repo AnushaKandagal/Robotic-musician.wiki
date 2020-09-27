@@ -11,7 +11,7 @@
 |2)|Make Selection from Tune Library| flow of Signal|
 | |user chooses tune| digital input|
 | |user selects tune| Display "tune selected_tunename"|
-|3)| State Change ( Tune Start )|Signal acknoldgement takes place|
+|3)| State Change ( Tune Start )|Signal acknowledgement takes place|
 | |User presses play key| Beep sound notification ( indicates tune started playing )|
 |4)|State Change ( Tune Change )|Remote Control passes IR Signal|
 | |user press next tune key| Displays name of next tune|
@@ -24,9 +24,9 @@
 ### **Listing the inputs, outputs of the system and represent black box model**
 | Input| Output|
 |------|-------|
-| Electrical energy| Mechanichal energy|
+| Electrical energy| Mechanical energy|
 | Program/code(Data)| Making of tunes, Indicator|
-|Wind Energy|Sound|
+|Wind Energy| Sound|
 ![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/Screen%20Shot%202019-02-21%20at%2010.11.20%20AM.png?raw=true)
 
 ## **Glass box representation of the above system **
@@ -40,3 +40,5 @@
 2. Design 2
 ![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/5.jpeg?raw=true)
 3. Design 3
+![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/3.jpeg?raw=true)
+4. Design 4
