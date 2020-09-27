@@ -42,3 +42,4 @@
 3. Design 3
 ![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/3.jpeg?raw=true)
 4. Design 4
+![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/4.jpeg?raw=true)
