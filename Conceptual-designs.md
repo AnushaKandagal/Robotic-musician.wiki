@@ -27,5 +27,7 @@
 | Electrical energy| Mechanichal energy|
 | Program/code(Data)| Making of tunes, Indicator|
 |Wind Energy|Sound|
+![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/Screen%20Shot%202019-02-21%20at%2010.11.20%20AM.png?raw=true)
 
+## **Glass box representation of the above system **
 
