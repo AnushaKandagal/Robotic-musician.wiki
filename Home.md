@@ -12,5 +12,4 @@
 * 3) It can be used by people of almost any age group , from teenagers to adults.
 * 4) It can have custom tunes which user can select according to preference and play instrument for the same.
 
-# **Sources of information-->**
 
