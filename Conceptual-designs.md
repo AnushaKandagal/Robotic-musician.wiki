@@ -17,3 +17,5 @@
 | |user press next tune key| Displays name of next tune|
 | |User selects tune| a tune gets selected|
 | | |Next tune starts playing|
+
+## **Function tree:**
