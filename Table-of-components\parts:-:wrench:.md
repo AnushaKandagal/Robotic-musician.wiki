@@ -1,6 +1,7 @@
 #** Table of components\parts: :wrench:**
-|S. No.|	Components or parts used| Mechanism|	Links|
-|1| The blower (or 4010 Cooling Fan)	|Provides automatic air blowing arrangement for instruments like flute|	https://www.banggood.in/DC-12V-2-Pin-0_13A-50mm-Brushless-Turbine-Blower-Cooling-Fan-for-3D-Printer-p-1146208.html?p=I819082835968201510Z&cur_warehouse=CN|
+
+|S. No.| Components or parts used| Mechanism| Links|
+|1     | The blower (or 4010 Cooling Fan)|Provides automatic air blowing arrangement for instruments like flute|https://www.banggood.in/DC-12V-2-Pin-0_13A-50mm-Brushless-Turbine-Blower-Cooling-Fan-for-3D-Printer-p-1146208.html?p=I819082835968201510Z&cur_warehouse=CN|
 |2|GearBox|Provides arrangement for movement of machine parts (ex. in guitar playing robot)| |	
 |3|9g servo motors| Enables the desired moment at particular angle|https://www.electronicscomp.com/towerpro-sg90-9gm-micro-servo-motor?gclid=EAIaIQobChMI5vXkx5yo4AIVAh4rCh2dCQV3EAQYASABEgJFcPD_BwE|
 |4|Arduino uno chip| Arduino is a microcontroller kit that can be used to control various devices|https://www.elprocus.com/arduino-basics-and-design/|
