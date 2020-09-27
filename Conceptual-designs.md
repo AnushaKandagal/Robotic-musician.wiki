@@ -38,4 +38,5 @@
 1. Design 1
 ![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/6.jpeg?raw=true)
 2. Design 2
-
+![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/5.jpeg?raw=true)
+3. Design 3
