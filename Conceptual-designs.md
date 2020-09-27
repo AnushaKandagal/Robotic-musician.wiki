@@ -36,3 +36,6 @@
 
 ## **selection path of the possible designs.**
 1. Design 1
+![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/6.jpeg?raw=true)
+2. Design 2
+
