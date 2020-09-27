@@ -32,4 +32,7 @@
 ## **Glass box representation of the above system **
 ![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/Screen%20Shot%202019-02-19%20at%206.58.57%20AM.png?raw=true)
 ## ** Morphological chart by exploring the other alternative means of achieving the sub functions.**
+![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/Screen%20Shot%202019-02-21%20at%2010.19.47%20AM.png?raw=true)
 
+## **selection path of the possible designs.**
+1. Design 1
