@@ -1,6 +1,7 @@
 # **Sources for inspiration:**
 1.https://www.youtube.com/watch?v=wdEAco2JqkQ A Shimon is a four-armed robot marimba player built at the Georgia Institute of Technology. He uses machine-learning programs, trained on music theory and a wide range of musical styles, to improvise melodies, sometimes playing chord structures that would be physically impossible for humans to hit.
 ![](https://www.aspenpublicradio.org/sites/kajx/files/201706/screen_shot_2017-06-29_at_4.27.56_pm.png)
+Shimon, the robotic marimba player, can listen to, understand, collaborate with, and surprise his human counterparts. Along with a few other robotic musicians and musical cyborgs developed by Georgia Tech’s Robotic Musicianship group, Shimon uses artificial intelligence and creativity algorithms to push musical experiences and outcomes to uncharted domains.
 
 2.https://www.youtube.com/watch?v=5M5ao1D4jWo In this project the sound ( music ) produced is pure mechanical & electrical sound. Of course, All instruments(except for the Tesla coil) are automatically controlled by computer's MIDI signal.
 
