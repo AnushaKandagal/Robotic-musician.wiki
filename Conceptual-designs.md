@@ -19,3 +19,13 @@
 | | |Next tune starts playing|
 
 ## **Function tree:**
+![](https://github.com/AnushaKandagal/Robotic-musician/blob/master/Screen%20Shot%202019-02-21%20at%2010.07.26%20AM.png?raw=true)
+
+### **Listing the inputs, outputs of the system and represent black box model**
+| Input| Output|
+|------|-------|
+| Electrical energy| Mechanichal energy|
+| Program/code(Data)| Making of tunes, Indicator|
+|Wind Energy|Sound|
+
+
